@@ -20,3 +20,7 @@ install:
 
 clean:
 	rm -rf .build build SHA256SUMS *.zip
+
+.PHONY: check-core
+check-core:
+	@bash scripts/check-core.sh

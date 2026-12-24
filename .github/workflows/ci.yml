@@ -25,6 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: make check-core
       - name: shellcheck
         run: docker compose run --rm lint-shell
       - name: actionlint
